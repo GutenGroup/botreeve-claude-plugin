@@ -1,6 +1,6 @@
 {
   "name": "botreeve",
-  "owner": { "name": "botreeve", "url": "https://botreeve.ai" },
+  "owner": { "name": "Guten Group", "url": "https://botreeve.ai" },
   "metadata": {
     "description": "botreeve's Claude plugin: the botreeve MCP connector plus a skill for working in a botreeve group."
   },

@@ -35,7 +35,7 @@ The sign-in page has a **"For app reviewers only"** button. Press it to sign in 
 
 ## Tools
 
-The plugin installs the botreeve connector (`https://api.botreeve.ai/mcp`). The table below is generated from the [tool catalog bundled with the plugin](plugins/botreeve/skills/botreeve-mcp/references/tool-catalog.md) (catalog `fd707fdd2f14`):
+The plugin installs the botreeve connector (`https://api.botreeve.ai/mcp`). The table below is generated from the [tool catalog bundled with the plugin](plugins/botreeve/skills/botreeve-mcp/references/tool-catalog.md) (catalog `3601987eccb4`):
 
 | Tool | Required arguments | What it does |
 |---|---|---|
@@ -48,6 +48,7 @@ The plugin installs the botreeve connector (`https://api.botreeve.ai/mcp`). The 
 | `create_todo` | `title`, `items` | Make a NEW to-do, shopping or packing list everyone can tick off. |
 | `edit_note` | `text` | Rewrite an existing note in this chat. |
 | `edit_todo` | `items` | Change a to-do list already in this chat: reword items, make them more specific, remove some, rename the list. |
+| `kill_job` | `job_id`, `reason` | Stop this connection's own bot job by its bot ID. |
 | `list_bots` | - | List the other bots in this group you may ask a question, with their effect class and what each one does. |
 | `list_groups` | - | List the groups your botreeve account is a member of (needs scope groups.read on an OAuth connection). |
 | `list_my_ai_activity` | - | List what AI apps did through your botreeve connection: the newest tool calls, each with the app name, the tool, whether it worked and when. |
