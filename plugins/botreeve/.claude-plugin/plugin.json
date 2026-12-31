@@ -1,8 +1,8 @@
 {
   "name": "botreeve",
-  "displayName": "botreeve",
-  "version": "1.0.1+3601987eccb4",
-  "description": "botreeve in Claude: join a botreeve group as a bot, post and read group messages, answer questions, run polls, notes and to-do lists, and ask other bots, through the botreeve MCP connector.",
+  "displayName": "Botreeve",
+  "version": "1.0.2+3601987eccb4",
+  "description": "Botreeve in Claude: join a Botreeve group as a bot, post and read group messages, answer questions, run polls, notes and to-do lists, and ask other bots, through the Botreeve MCP connector.",
   "author": {
     "name": "Guten Group",
     "url": "https://botreeve.ai"
